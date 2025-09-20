@@ -1,7 +1,9 @@
 
   # Legal Document AI Website
 
-  This is a code bundle for Legal Document AI Website. The original project is available at https://www.figma.com/design/XwuCu8QcMTzIDnheMr5Isa/Legal-Document-AI-Website.
+Legal Document AI Website
+This is a code bundle for Legal Document AI Website.
+
 
   ## Running the code
 
